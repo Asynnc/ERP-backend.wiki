@@ -32,3 +32,6 @@
 > Tratando excessões
 - [x] Criar classe de erros
 - [x] Lindando com erros globais
+
+> Testes
+- [ ] Teste do Model de Usuário
