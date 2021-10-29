@@ -20,9 +20,9 @@
 
 > Autenticação
 - [x] Conceito de autenticação
-- [x] Validando credenciais
-- [x] Gerando token JWT
-- [x] Rotas autenticadas
+- [ ] Validando credenciais
+- [ ] Gerando token JWT
+- [ ] Rotas autenticadas
 
 > Upload de imagens
 - [x] Conceito de Upload
