@@ -1,4 +1,4 @@
-### Planing
+### Planning
 
 > Banco de dados
 
