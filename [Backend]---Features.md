@@ -34,4 +34,6 @@
 - [x] Lindando com erros globais
 
 > Testes
+- [ ] Adicionar o Jest
+- [ ] Adicionar o Supertest
 - [ ] Teste do Model de Usuário
