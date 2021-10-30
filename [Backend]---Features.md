@@ -15,18 +15,18 @@
 - [x] Criptografar senha do usuário
 - [x] Listar todos os usuários
 - [x] Listar um usuário por ID
-- [ ] Deletar um usuário
+- [x] Deletar um usuário
 - [ ] Atualizar um usuário
 
 > Autenticação
 - [x] Conceito de autenticação
-- [ ] Validando credenciais
-- [ ] Gerando token JWT
-- [ ] Rotas autenticadas
+- [x] Validando credenciais
+- [x] Gerando token JWT
+- [x] Rotas autenticadas
 
 > Upload de imagens
 - [x] Conceito de Upload
-- [ ] Atualizar Avatar do usuário
+- [x] Atualizar Avatar do usuário
 - [ ] Servir arquivos estáticos
 
 > Tratando excessões
@@ -34,6 +34,6 @@
 - [x] Lindando com erros globais
 
 > Testes
-- [ ] Adicionar o Jest
-- [ ] Adicionar o Supertest
-- [ ] Teste do Model de Usuário
+- [x] Adicionar o Jest
+- [x] Adicionar o Supertest
+- [x] Teste do Model de Usuário
