@@ -10,7 +10,6 @@
 
 - [x] Criar model de Usuário
 - [x] Criar migration de Usuário
-- [ ] Relacionamentos no Model do Usuário
 - [x] Criar usuário
 - [x] Criptografar senha do usuário
 - [x] Listar todos os usuários
