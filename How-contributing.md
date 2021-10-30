@@ -1,4 +1,4 @@
-## How contributing
+## How to contributing
 
 1. Fork it (<https://github.com/Ellie-on/ERP/fork>)
 2. Create your feature branch (`git checkout -b feature/fooBar`)
