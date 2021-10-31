@@ -37,3 +37,9 @@
 - [x] Adicionar o Jest
 - [x] Adicionar o Supertest
 - [x] Teste do Model de Usuário
+
+> Controle de acesso
+- [x] Conceito de Access Control
+- [x] Criar migrations do conceito
+- [x] Criar models do conceito
+- [ ] Criar service do conceito
