@@ -43,3 +43,13 @@
 - [x] Criar migrations do conceito
 - [x] Criar models do conceito
 - [ ] Criar service do conceito
+
+> Cadastro de produtos
+
+- [x] Criar model de Produto
+- [x] Criar migration de Produto
+- [x] Criar Produto
+- [x] Listar todos os produtos
+- [ ] Listar um produto por nome
+- [ ] Deletar um produtos
+- [ ] Atualizar um produtos
