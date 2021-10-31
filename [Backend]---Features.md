@@ -16,6 +16,7 @@
 - [x] Listar um usuário por ID
 - [x] Deletar um usuário
 - [ ] Atualizar um usuário
+- [x] Atualizar a senha do usuário
 
 > Autenticação
 - [x] Conceito de autenticação
