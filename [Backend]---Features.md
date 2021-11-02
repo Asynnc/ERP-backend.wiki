@@ -38,12 +38,6 @@
 - [x] Adicionar o Supertest
 - [x] Teste do Model de Usuário
 
-> Controle de acesso
-- [x] Conceito de Access Control
-- [x] Criar migrations do conceito
-- [x] Criar models do conceito
-- [ ] Criar service do conceito
-
 > Cadastro de produtos
 
 - [x] Criar model de Produto
@@ -53,3 +47,14 @@
 - [ ] Listar um produto por nome
 - [ ] Deletar um produtos
 - [ ] Atualizar um produtos
+
+> Controle de acessos de um usuário
+
+- [x] Criar model de role
+- [x] Criar model de permissions
+- [x] Criar migrations com tabelas pivot
+- [x] Criar service de role
+- [x] Criar service de permissions
+- [x] Criar relacionamento de permissions com roles
+- [x] Criar relacionamento com user com roles
+- [x] Criar relacionamento com user
